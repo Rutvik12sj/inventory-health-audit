@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inventory-health-audit"
+version = "0.1.0"
+description = "Audit inventory health from a CSV: days of supply, ABC class, excess and dead stock."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Rutvik Ramani" }]
+keywords = ["inventory", "supply-chain", "abc-analysis", "dead-stock", "logistics"]
+dependencies = []
+
+[project.scripts]
+inventory-health-audit = "inventory_health_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
